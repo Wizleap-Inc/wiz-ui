@@ -17,6 +17,8 @@
     },
     "reg-publish-s3-plugin": {
       "bucketName": "visual-regression-test.wiz-ui",
+      "enableACL": false,
+      "customDomain": "d36p3qyit0j69e.cloudfront.net",
       "sdkOptions": {
         "region": "ap-northeast-1"
       }
