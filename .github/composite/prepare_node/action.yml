@@ -16,7 +16,7 @@ runs:
       working-directory: ${{ inputs.cwd }}
       run: corepack enable
 
-    - uses: pnpm/action-setup@v4
+    - uses: chainguard-actions/pnpm-action-setup@55cb2ce0b5b539c43e25408829527813a667ff5e # v4.4.0
       if: ${{ inputs.enable-corepack }} == 'false'
       # If you're not setting the packageManager field in package.json, add the version here
       with:
@@ -34,7 +34,7 @@ runs:
       run: |
         echo "YEAR_MONTH=$(/bin/date -u "+%Y%m")" >> $GITHUB_OUTPUT
 
-    - uses: actions/cache@v3
+    - uses: actions/cache@6f8efc29b200d32929f49075959781ed54ec270c # v3.5.0
       name: Setup pnpm cache
       with:
         path: ${{ steps.pnpm-config.outputs.STORE_PATH }}

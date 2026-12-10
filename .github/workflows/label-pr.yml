@@ -7,7 +7,7 @@ jobs:
   triage:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/labeler@v3
+      - uses: actions/labeler@3d612d72e6784a1a65365cc6d33b5a001c12bf10 # v3.1.0
         with:
           repo-token: "${{ secrets.GITHUB_TOKEN }}"
           sync-labels: true

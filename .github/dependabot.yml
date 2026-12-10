@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # Action はコミット SHA で固定しているので、上げるのは Dependabot に任せる。
+  # 公開から 7 日経った版だけにする (乗っ取られて出た版は、たいてい数日で見つかって消される)
+  - package-ecosystem: "github-actions"
+    directories:
+      - "/"
+      - "/.github/composite/prepare_node"
+    schedule:
+      interval: "monthly"
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns:
+          - "*"
