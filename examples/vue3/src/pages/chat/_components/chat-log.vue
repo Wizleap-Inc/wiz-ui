@@ -1,7 +1,7 @@
 <template>
   <WizBox ref="chatListRef" overflow-y="scroll" width="100%">
     <WizVStack gap="xs" py="xs">
-      <template v-for="message in displayMessages" :key="message.date">
+      <template v-for="message in displayMessages" :key="message.date.getTime()">
         <WizHStack justify="center">
           <WizTag
             :label="formatDateToMonthDayWeek(message.date)"
