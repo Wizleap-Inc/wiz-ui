@@ -1,15 +1,25 @@
 🏭 ci:
-  - ".github/**/*"
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**/*"
 
 ✅ test:
-  - "**/*.test.ts"
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.test.ts"
 
 🎨 story:
-  - "**/*.stories.ts"
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.stories.ts"
 
 📝 docs:
-  - "docs/**/*.md"
+  - changed-files:
+      - any-glob-to-any-file:
+          - "docs/**/*.md"
 
 ⬆️ dependencies:
-  - "**/package.json"
-  - "**/package-lock.json"
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/package.json"
+          - "**/package-lock.json"
