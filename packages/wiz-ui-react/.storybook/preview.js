@@ -1,4 +1,4 @@
-import { fn } from "@storybook/test";
+import { fn } from "storybook/test";
 import { withScreenshot } from "storycap";
 export const parameters = {
   // https://storybook.js.org/docs/essentials/actions#via-storybooktest-fn-spy-function
@@ -13,12 +13,12 @@ export const parameters = {
     },
   },
   backgrounds: {
-    values: [
-      {
+    options: {
+      gradient: {
         name: "gradient",
         value: "center / cover url(./public/images/gradient.png)",
       },
-    ],
+    },
   },
   screenshot: {
     waitFor: "fontLoading",

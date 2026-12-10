@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/rules-of-hooks */
 import { Meta, StoryObj } from "@storybook/react";
-import { fireEvent, within } from "@storybook/test";
 import { useState } from "react";
+import { fireEvent, within } from "storybook/test";
 
 import { WizSelectBox } from "..";
 

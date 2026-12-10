@@ -1,7 +1,7 @@
 /* eslint-disable react-hooks/rules-of-hooks */
 import { Meta, StoryObj } from "@storybook/react";
-import { userEvent, within } from "@storybook/test";
 import { ComponentProps, useState } from "react";
+import { userEvent, within } from "storybook/test";
 
 import { WizChatCard } from "..";
 import { Message } from "../components/types";

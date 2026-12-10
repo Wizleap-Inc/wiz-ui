@@ -1,4 +1,4 @@
-import { fn } from "@storybook/test";
+import { fn } from "storybook/test";
 import { withScreenshot } from "storycap";
 
 export const parameters = {
@@ -17,12 +17,12 @@ export const parameters = {
     },
   },
   backgrounds: {
-    values: [
-      {
+    options: {
+      gradient: {
         name: "gradient",
         value: "center / cover url(./public/images/gradient.png)",
       },
-    ],
+    },
   },
   screenshot: {
     waitFor: "fontLoading",

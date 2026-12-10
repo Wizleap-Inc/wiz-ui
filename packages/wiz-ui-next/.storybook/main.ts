@@ -11,10 +11,8 @@ const config: StorybookConfig = {
 
   addons: [
     "@storybook/addon-links",
-    "@storybook/addon-essentials",
-    "@storybook/addon-interactions",
+    "@storybook/addon-docs",
     "@storybook/addon-a11y",
-    "storycap",
     "@chromatic-com/storybook",
   ],
 
@@ -29,6 +27,13 @@ const config: StorybookConfig = {
       plugins: [vanillaExtractPlugin()],
       alias: {
         "@": path.resolve(storybookDir, "../src"),
+      },
+      resolve: {
+        alias: {
+          // storycap 5 のデコレーターは Storybook 8 までの @storybook/preview-api を import する。
+          // Storybook 10 では同じ API が storybook/preview-api にあるので、そちらに向ける
+          "@storybook/preview-api": "storybook/preview-api",
+        },
       },
       base: "./",
     });

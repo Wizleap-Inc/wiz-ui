@@ -1,6 +1,6 @@
-import { expect, userEvent, waitFor, within } from "@storybook/test";
 import { Meta, StoryFn } from "@storybook/vue3";
 import { ARIA_LABELS } from "@wizleap-inc/wiz-ui-constants";
+import { expect, userEvent, waitFor, within } from "storybook/test";
 import { ref } from "vue";
 
 import { WizHStack } from "@/components";
