@@ -1,5 +1,5 @@
-import { expect, userEvent, waitFor, within } from "@storybook/test";
 import { Meta, StoryFn } from "@storybook/vue3";
+import { expect, userEvent, waitFor, within } from "storybook/test";
 import { ref } from "vue";
 
 import WizVoiceInput from "./voice-input.vue";

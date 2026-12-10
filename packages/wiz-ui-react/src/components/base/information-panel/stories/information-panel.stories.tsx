@@ -17,9 +17,11 @@ const meta: Meta<typeof WizInformationPanel> = {
   parameters: {
     layout: "fullscreen",
     backgrounds: {
-      default: "dark",
-      values: [{ name: "dark", value: "#EEF0EF" }],
+      options: { dark: { name: "dark", value: "#EEF0EF" } },
     },
+  },
+  globals: {
+    backgrounds: { value: "dark" },
   },
 };
 

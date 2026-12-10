@@ -43,11 +43,14 @@ export default defineConfig({
       cssFileName: "style",
     },
     rollupOptions: {
-      external: ["react", "react-dom"],
+      // react/jsx-runtime を同梱すると、その中の CommonJS の require("react") が rolldown (vite 8) では
+      // import に変換されず、ES 版を読み込んだ時点で「require が無い」と例外になる。React 本体と同じく利用側のものを使う
+      external: ["react", "react-dom", "react/jsx-runtime"],
       output: {
         globals: {
           react: "React",
           "react-dom": "ReactDOM",
+          "react/jsx-runtime": "ReactJSXRuntime",
         },
       },
     },
