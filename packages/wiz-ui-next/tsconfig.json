@@ -7,8 +7,7 @@
     },
     "types": [
       "vite/client",
-      "@testing-library/jest-dom",
-      "unplugin-vue-define-options/macros-global"
+      "@testing-library/jest-dom"
     ]
   },
   "include": [

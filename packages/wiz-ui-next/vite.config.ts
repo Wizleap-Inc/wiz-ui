@@ -4,7 +4,6 @@ import { vanillaExtractPlugin } from "@vanilla-extract/vite-plugin";
 import Vue from "@vitejs/plugin-vue";
 import copy from "rollup-plugin-copy";
 import { visualizer } from "rollup-plugin-visualizer";
-import DefineOptions from "unplugin-vue-define-options/vite";
 import { defineConfig } from "vite";
 import Dts from "vite-plugin-dts";
 
@@ -14,7 +13,6 @@ export default defineConfig({
     Dts({
       entryRoot: path.resolve(__dirname, "src"),
     }),
-    DefineOptions(),
     vanillaExtractPlugin(),
     visualizer(),
     copy({
