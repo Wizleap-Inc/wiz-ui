@@ -7,6 +7,10 @@ on:
     branches-ignore:
       - "**"
 
+permissions:
+  contents: read
+  pull-requests: write
+
 jobs:
   analyze:
     runs-on: ubuntu-22.04
