@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "3.4.38",
+    "vue": "3.5.42",
     "@wizleap-inc/wiz-ui-next": "workspace:",
     "@wizleap-inc/wiz-ui-utils": "workspace:",
     "@wizleap-inc/wiz-ui-constants": "workspace:"
@@ -17,6 +17,6 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "5.2.3",
     "vue-router": "^4.1.6",
-    "vue-tsc": "2.0.29"
+    "vue-tsc": "2.1.10"
   }
 }
