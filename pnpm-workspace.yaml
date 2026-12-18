@@ -5,3 +5,13 @@ packages:
 onlyBuiltDependencies:
   - '@swc/core'
   - esbuild
+
+# 親が脆弱な版を固定しているもの。親の新しい版で外れたら消す
+overrides:
+  # vite-plugin-dts の範囲内の最新 (7.60+) は typescript 6 を連れてきて他の peer 解決まで変わるため、
+  # lodash 4.18 に上がる最初の版に留める (CVE-2026-4800 / CVE-2026-2950、minimatch 3.0 の CVE-2026-27903)
+  '@microsoft/api-extractor@<7.58.1': 7.58.1
+  # reg-cli 0.18 系が 7.0.6 を固定している (CVE-2026-137197 / 137198 / 137199)
+  'cross-spawn@>=7.0.0 <7.1.1': ^7.1.1
+  # reg-suit が inquirer 8.2.6 を固定しており、external-editor 経由で tmp 0.0.33 が残る (CVE-2026-44705 / CVE-2025-54798)
+  'inquirer@8.2.6': 8.2.7
