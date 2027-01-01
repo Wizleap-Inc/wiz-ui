@@ -39,7 +39,7 @@ jobs:
       # v2 は Changesets CLI v3 専用で、CLI v2 では起動時にエラーになる。CLI を v3 に上げるまで v1 を使う
       - name: Create Release Pull Request or Publish to npm
         id: changesets
-        uses: chainguard-actions/changesets-action@7d7d32882a43c8d9a546b3a138663e0b718213e9 # v1.9.0
+        uses: chainguard-actions/changesets-action@e82b3091ebfc108fad6b74f4c364835d4b171fac # v2.2.0
         with:
           publish: pnpm release
         env:
